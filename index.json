@@ -162,5 +162,62 @@
     "sources": [
       "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important"
     ]
+  },
+  {
+    "id": "externalities-and-public-goods",
+    "title": "Externalities and public goods",
+    "path": "economics/externalities-and-public-goods.md",
+    "domain": "economics",
+    "tags": [
+      "externalities",
+      "third",
+      "party",
+      "public",
+      "goods",
+      "nonrival",
+      "nonexcludable",
+      "free",
+      "rider"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods"
+    ]
+  },
+  {
+    "id": "social-stratification-and-mobility",
+    "title": "Social stratification and mobility",
+    "path": "sociology/social-stratification-and-mobility.md",
+    "domain": "sociology",
+    "tags": [
+      "social",
+      "stratification",
+      "mobility",
+      "class",
+      "education",
+      "inequality"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/books/introduction-sociology-3e/pages/9-1-what-is-social-stratification"
+    ]
+  },
+  {
+    "id": "income-distribution-and-gini-coefficient",
+    "title": "Income distribution and Gini coefficient",
+    "path": "development/income-distribution-and-gini-coefficient.md",
+    "domain": "development",
+    "tags": [
+      "income",
+      "distribution",
+      "inequality",
+      "gini",
+      "lorenz",
+      "curve"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SI.POV.GINI"
+    ]
   }
 ]

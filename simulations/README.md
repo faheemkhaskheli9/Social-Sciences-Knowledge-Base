@@ -7,3 +7,5 @@ Every script uses only Python 3.10+ standard library and synthetic or analytical
 - [confounding.py](confounding.py): `python simulations/confounding.py`
 
 Related project: [https://github.com/faheemkhaskheli9/Simulations](https://github.com/faheemkhaskheli9/Simulations).
+
+- [gini.py](gini.py): `python simulations/gini.py` (CSV output; synthetic or analytical teaching demonstration).

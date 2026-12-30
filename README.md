@@ -40,3 +40,9 @@ Browse the [public knowledge base directory](https://github.com/faheemkhaskheli9
 - Run standalone examples from [simulations](simulations/README.md).
 - Validate: `python -m unittest discover -v`.
 - Cross-domain catalog: [https://github.com/faheemkhaskheli9/KnowledgeBase](https://github.com/faheemkhaskheli9/KnowledgeBase).
+
+## Next-phase topics
+
+- [Externalities and public goods](economics/externalities-and-public-goods.md) — externalities, third, party, public, goods, nonrival, nonexcludable, free, rider
+- [Social stratification and mobility](sociology/social-stratification-and-mobility.md) — social, stratification, mobility, class, education, inequality
+- [Income distribution and Gini coefficient](development/income-distribution-and-gini-coefficient.md) — income, distribution, inequality, gini, lorenz, curve

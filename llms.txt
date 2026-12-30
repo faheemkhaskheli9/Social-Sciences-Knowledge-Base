@@ -11,3 +11,9 @@
 - [Social science measurement and causal inference](methods/social-science-measurement-and-causal-inference.md) — survey, sampling, confounding, causal, inference
 - [Development indicators and comparability](development/development-indicators-and-comparability.md) — development, gdp, poverty, population, indicators
 - [Decision models and unit economics](business/decision-models-and-unit-economics.md) — business, unit, economics, fixed, variable, cost, break, even
+
+## Next-phase topics
+
+- [Externalities and public goods](economics/externalities-and-public-goods.md) — externalities, third, party, public, goods, nonrival, nonexcludable, free, rider
+- [Social stratification and mobility](sociology/social-stratification-and-mobility.md) — social, stratification, mobility, class, education, inequality
+- [Income distribution and Gini coefficient](development/income-distribution-and-gini-coefficient.md) — income, distribution, inequality, gini, lorenz, curve
