@@ -1,0 +1,166 @@
+[
+  {
+    "id": "scarcity-and-opportunity-cost",
+    "title": "Scarcity and opportunity cost",
+    "path": "economics/scarcity-and-opportunity-cost.md",
+    "domain": "economics",
+    "tags": [
+      "scarcity",
+      "incentives",
+      "opportunity",
+      "cost",
+      "tradeoff"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important"
+    ]
+  },
+  {
+    "id": "supply-demand-and-equilibrium",
+    "title": "Supply demand and equilibrium",
+    "path": "economics/supply-demand-and-equilibrium.md",
+    "domain": "economics",
+    "tags": [
+      "supply",
+      "demand",
+      "price",
+      "elasticity",
+      "market",
+      "equilibrium"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important"
+    ]
+  },
+  {
+    "id": "inflation-and-purchasing-power",
+    "title": "Inflation and purchasing power",
+    "path": "economics/inflation-and-purchasing-power.md",
+    "domain": "economics",
+    "tags": [
+      "inflation",
+      "price",
+      "index",
+      "real",
+      "nominal",
+      "purchasing",
+      "power"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "https://datatopics.worldbank.org/world-development-indicators/about-world-development-indicators.html"
+    ]
+  },
+  {
+    "id": "cognition-and-decision-making",
+    "title": "Cognition and decision making",
+    "path": "psychology/cognition-and-decision-making.md",
+    "domain": "psychology",
+    "tags": [
+      "cognition",
+      "attention",
+      "memory",
+      "judgment",
+      "bias"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/books/psychology-2e/pages/1-introduction"
+    ]
+  },
+  {
+    "id": "social-institutions-and-inequality",
+    "title": "Social institutions and inequality",
+    "path": "sociology/social-institutions-and-inequality.md",
+    "domain": "sociology",
+    "tags": [
+      "institutions",
+      "inequality",
+      "sociology",
+      "norms",
+      "social",
+      "structure"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/books/introduction-sociology-3e/pages/2-introduction",
+      "https://datatopics.worldbank.org/world-development-indicators/about-world-development-indicators.html"
+    ]
+  },
+  {
+    "id": "governance-and-policy-evaluation",
+    "title": "Governance and policy evaluation",
+    "path": "governance/governance-and-policy-evaluation.md",
+    "domain": "governance",
+    "tags": [
+      "governance",
+      "institutions",
+      "accountability",
+      "public",
+      "policy"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/books/introduction-sociology-3e/pages/2-introduction",
+      "https://datatopics.worldbank.org/world-development-indicators/about-world-development-indicators.html"
+    ]
+  },
+  {
+    "id": "social-science-measurement-and-causal-inference",
+    "title": "Social science measurement and causal inference",
+    "path": "methods/social-science-measurement-and-causal-inference.md",
+    "domain": "methods",
+    "tags": [
+      "survey",
+      "sampling",
+      "confounding",
+      "causal",
+      "inference"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/books/introduction-sociology-3e/pages/2-introduction",
+      "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction"
+    ]
+  },
+  {
+    "id": "development-indicators-and-comparability",
+    "title": "Development indicators and comparability",
+    "path": "development/development-indicators-and-comparability.md",
+    "domain": "development",
+    "tags": [
+      "development",
+      "gdp",
+      "poverty",
+      "population",
+      "indicators"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://datatopics.worldbank.org/world-development-indicators/about-world-development-indicators.html"
+    ]
+  },
+  {
+    "id": "decision-models-and-unit-economics",
+    "title": "Decision models and unit economics",
+    "path": "business/decision-models-and-unit-economics.md",
+    "domain": "business",
+    "tags": [
+      "business",
+      "unit",
+      "economics",
+      "fixed",
+      "variable",
+      "cost",
+      "break",
+      "even"
+    ],
+    "status": "draft",
+    "sources": [
+      "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important"
+    ]
+  }
+]

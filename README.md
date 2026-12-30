@@ -1,6 +1,6 @@
 # Social Sciences Knowledge Base
 
-A planned educational reference for the study of societies, institutions, human behavior and social systems, intended for students, researchers and interdisciplinary AI agents.
+An educational reference for the study of societies, institutions, human behavior and social systems, intended for students, researchers and interdisciplinary AI agents.
 
 ## Planned study areas
 
@@ -20,3 +20,23 @@ This is a scope outline, not a completed or peer-reviewed collection. Future mat
 - [Artificial intelligence and computational methods](https://github.com/faheemkhaskheli9/AI-Knowledge-Base)
 
 Browse the [public knowledge base directory](https://github.com/faheemkhaskheli9/KnowledgeBase).
+
+## Topics
+
+- [Scarcity and opportunity cost](economics/scarcity-and-opportunity-cost.md) — scarcity, incentives, opportunity, cost, tradeoff
+- [Supply demand and equilibrium](economics/supply-demand-and-equilibrium.md) — supply, demand, price, elasticity, market, equilibrium
+- [Inflation and purchasing power](economics/inflation-and-purchasing-power.md) — inflation, price, index, real, nominal, purchasing, power
+- [Cognition and decision making](psychology/cognition-and-decision-making.md) — cognition, attention, memory, judgment, bias
+- [Social institutions and inequality](sociology/social-institutions-and-inequality.md) — institutions, inequality, sociology, norms, social, structure
+- [Governance and policy evaluation](governance/governance-and-policy-evaluation.md) — governance, institutions, accountability, public, policy
+- [Social science measurement and causal inference](methods/social-science-measurement-and-causal-inference.md) — survey, sampling, confounding, causal, inference
+- [Development indicators and comparability](development/development-indicators-and-comparability.md) — development, gdp, poverty, population, indicators
+- [Decision models and unit economics](business/decision-models-and-unit-economics.md) — business, unit, economics, fixed, variable, cost, break, even
+
+## Use
+
+- Read [AGENTS.md](AGENTS.md), [INDEX.md](INDEX.md), or [index.json](index.json).
+- Search offline: `python kb.py search "query"`. Read: `python kb.py read TOPIC-ID`.
+- Run standalone examples from [simulations](simulations/README.md).
+- Validate: `python -m unittest discover -v`.
+- Cross-domain catalog: [https://github.com/faheemkhaskheli9/KnowledgeBase](https://github.com/faheemkhaskheli9/KnowledgeBase).
